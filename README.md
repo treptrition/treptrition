@@ -7,8 +7,17 @@
   <a href="https://codebyutkarsh.in"><img src="https://img.shields.io/badge/Portfolio-codebyutkarsh.in-6D28D9?style=for-the-badge" alt="Portfolio at codebyutkarsh.in"></a>
   <a href="https://www.linkedin.com/in/utkarsht2026/"><img src="https://img.shields.io/badge/LinkedIn-utkarsht2026-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
+I'm Utkarsh, a B.Tech Computer Science student at Jaypee University of Information Technology (JUIT), documenting my journey through the world of technology, development, and innovation.
 
-I’m Utkarsh, a B.Tech CSE student at JUIT, documenting my CS journey. I build web and Android apps, many of them around problems students actually have: keeping track of internships, hackathons, timetables and deadlines.
+My journey so far has been shaped by curiosity, experimentation, and the opportunities to turn ideas into reality. It started with **TRYST, IIT Delhi's annual tech fest**, where I pitched an AI-driven idea and earned a place among the shortlisted participants from across India. Later, at the beginning of my college journey, I participated in the **Smart India Hackathon (SIH)**, where my team secured a respectable position in the internal selection rounds.
+
+Beyond competitions, I've explored development through projects like **FitForge**, a fitness application, along with various tools designed to make everyday student life easier. Each project has taught me something new about problem-solving, building practical solutions, and translating concepts into working products.
+
+I'm particularly fascinated by the intersection of technology, creativity, and design. Currently, I'm exploring **3D web development**, experimenting with interactive experiences, modern web technologies, and creative ways to bring websites to life.
+
+I'm still learning, building, breaking things, and improving every day. This space is where I document that process — the projects I build, the challenges I face, the things I learn, and everything in between.
+
+**Welcome to my journey.**
 
 ## Projects
 
