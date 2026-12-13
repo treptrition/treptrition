@@ -93,8 +93,8 @@ My own corner of the web, with more about me and what I’m making.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/treptrition/treptrition/main/profile/stats.svg?v=cache-fix" alt="Utkarsh's GitHub stats" height="170">
-  <img src="https://raw.githubusercontent.com/treptrition/treptrition/main/profile/top-langs.svg?v=cache-fix" alt="Utkarsh's top languages" height="170">
+  <img src="https://raw.githubusercontent.com/treptrition/treptrition/main/profile/stats.svg?v=49129027416-1" alt="Utkarsh's GitHub stats" height="170">
+  <img src="https://raw.githubusercontent.com/treptrition/treptrition/main/profile/top-langs.svg?v=49129027416-1" alt="Utkarsh's top languages" height="170">
 </p>
 
 <picture>
