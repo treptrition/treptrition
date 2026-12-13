@@ -66,10 +66,37 @@ My own corner of the web, with more about me and what I’m making.
 </tr>
 </table>
 
-## Tools I use
+## Tech stack
 
-| Area | Tools |
-|---|---|
-| Android | Kotlin, Jetpack Compose, Capacitor |
-| Web | React, TypeScript, Vite, Tailwind CSS |
-| AI | Gemini API |
+**What I build with**
+
+<p><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,react,ts,vite,tailwind,html,firebase,git,github&perline=11" alt="Kotlin, Android Studio, Gradle, React, TypeScript, Vite, Tailwind CSS, HTML, Firebase, Git, GitHub"></p>
+
+<p>
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API">
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor">
+</p>
+
+**Languages I also work with**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/C-5C6BC0?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="Utkarsh's GitHub stats" height="170">
+  <img src="./profile/top-langs.svg" alt="Utkarsh's top languages" height="170">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/treptrition/treptrition/output/snake-dark.svg">
+  <img alt="Snake eating Utkarsh's contribution graph" src="https://raw.githubusercontent.com/treptrition/treptrition/output/snake.svg" width="100%">
+</picture>
