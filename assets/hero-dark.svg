@@ -1,23 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 200" width="1200" height="200" role="img">
-<title>Utkarsh Tiwari with Laddu, an animated pixel-art cat cycling through six activities</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img">
+<title>Utkarsh Tiwari with Laddu, an animated pixel-art cat cycling through sleeping, playing, meowing, running, greeting and eating</title>
 <style>
 text{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.w{fill:#B78BFF;font-size:25px;font-weight:700;opacity:0;animation:show 12s infinite}
-.w0{opacity:1;animation-delay:0s}
-.w1{animation-delay:3s}
-.w2{animation-delay:6s}
-.w3{animation-delay:9s}
-@keyframes show{0%,22%{opacity:1}25%,100%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.w{animation:none;opacity:1}}
+.w{fill:#B78BFF;font-size:25px;font-weight:700;opacity:0;animation:words 12s infinite}
+.w0{animation-delay:0s}.w1{animation-delay:3s}.w2{animation-delay:6s}.w3{animation-delay:9s}
+@keyframes words{0%,22%{opacity:1}25%,100%{opacity:0}}
+.scene{opacity:0;animation:scene 14.4s steps(1,end) infinite}
+.s0{animation-delay:0s}.s1{animation-delay:-2.4s}.s2{animation-delay:-4.8s}.s3{animation-delay:-7.2s}.s4{animation-delay:-9.6s}.s5{animation-delay:-12s}
+@keyframes scene{0%,16.65%{opacity:1}16.66%,100%{opacity:0}}
+.cat{transform-origin:80px 110px}
+.sleep{animation:breathe 1.4s ease-in-out infinite}
+.play{animation:bob .5s ease-in-out infinite alternate}
+.run{animation:dash .45s ease-in-out infinite alternate}
+.hello{animation:bob .7s ease-in-out infinite alternate}
+.eat{animation:nibble .45s ease-in-out infinite alternate}
+@keyframes breathe{to{transform:scaleY(.97) translateY(2px)}}
+@keyframes bob{to{transform:translateY(-3px)}}
+@keyframes dash{to{transform:translateX(5px) translateY(-2px)}}
+@keyframes nibble{to{transform:translateY(3px)}}
+@media(prefers-reduced-motion:reduce){.w,.scene,.cat{animation:none!important}.s0{opacity:1}.w0{opacity:1}}
 </style>
 <rect x="4" y="30" width="6" height="126" rx="3" fill="#B78BFF"/>
 <text x="32" y="91" font-size="54" font-weight="800" letter-spacing="-1.5" fill="#F5F7FF">Utkarsh Tiwari</text>
 <text x="34" y="139" font-size="25" fill="#B8C2D6">I build</text>
-<text class="w w0" x="112" y="139">Android apps</text>
-<text class="w w1" x="112" y="139">web apps</text>
-<text class="w w2" x="112" y="139">AI features</text>
-<text class="w w3" x="112" y="139">tools for students</text>
+<text class="w w0" x="112" y="139">Android apps</text><text class="w w1" x="112" y="139">web apps</text><text class="w w2" x="112" y="139">AI features</text><text class="w w3" x="112" y="139">tools for students</text>
 <path d="M34 158H610" stroke="#B78BFF" stroke-opacity=".25" stroke-width="2"/>
-<circle cx="930" cy="94" r="3" fill="#B78BFF" opacity=".55"/>
-<image href="./laddu-activities.gif" xlink:href="./laddu-activities.gif" x="970" y="27" width="190" height="144" preserveAspectRatio="xMidYMid meet"/>
+<g transform="translate(970 0)"><g class="scene s0"><g class="cat sleep"><ellipse cx="80" cy="125" rx="67" ry="8" fill="#8B789B" opacity=".65"/><path d="M36 104h8V88h8V78h16V68h35v8h16v9h9v25h-9v10H42v-7h-6z" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M37 99h9V86h8V76h12v-8h13v8h-8v9H57v12H46v11H36z" fill="#d88a35"/><path d="M107 97h12v-8h10v8h8v10h-8v8h-14v-8h-8z" fill="#d88a35" stroke="#30233A" stroke-width="2"/><path d="M45 78V52h12v9h8v17M92 69V51h12v10h8v11" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M48 72V58h5v11h7v6M98 67V57h4v10h6v4" fill="#efa0a0"/><path d="M52 92h9m18 0h9" stroke="#30233A" stroke-width="3" stroke-linecap="round"/><path d="M70 101h9m-5 0v3" stroke="#d98b80" stroke-width="2"/><text x="135" y="52" fill="#B78BFF" font-size="24" font-weight="800">z</text><text x="149" y="34" fill="#B78BFF" font-size="30" font-weight="800">z</text></g></g><g class="scene s1"><g class="cat play"><ellipse cx="83" cy="127" rx="70" ry="7" fill="#8B789B" opacity=".65"/><path d="M36 104h12V88h18V77h48v10h11v25h-8v8H49v-8h-13z" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M38 98h9V85h10v-8h12v9H57v13H47v10H38z" fill="#d88a35"/><path d="M108 96h10v-9h11v10h8v12h-8v9h-14v-9h-7z" fill="#d88a35" stroke="#30233A" stroke-width="2"/><path d="M44 80V57h12v10h8v14M91 76V55h12v10h8v12" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M48 72v-9h4v8h7v5M97 70v-9h4v9h7v4" fill="#efa0a0"/><circle cx="60" cy="94" r="3" fill="#30233A"/><circle cx="82" cy="94" r="3" fill="#30233A"/><circle cx="23" cy="119" r="17" fill="#cf3430" stroke="#30233A" stroke-width="3"/><path d="M12 112l20 14m-17 1 18-18" stroke="#f47b69" stroke-width="3"/><path d="M39 128h-12v6H16" fill="none" stroke="#cf3430" stroke-width="4"/></g></g><g class="scene s2"><g class="cat meow"><ellipse cx="80" cy="128" rx="58" ry="7" fill="#8B789B" opacity=".65"/><path d="M49 124V91h10V80h10V71h28v9h10v12h8v32h-8v4H58z" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M51 91h11V79h11v-8h10v8H75v9H63v12H52z" fill="#d88a35"/><path d="M58 81V55h12v10h8v15M94 78V55h12v10h8v14" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M62 69V60h5v11h7v6M100 68v-9h4v9h6v5" fill="#efa0a0"/><ellipse cx="72" cy="96" rx="4" ry="6" fill="#d99b32"/><ellipse cx="98" cy="96" rx="4" ry="6" fill="#d99b32"/><path d="M81 108q7 12 14 0" fill="#c94f48" stroke="#30233A" stroke-width="2"/><path d="M132 32h55v34h-55z" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M143 66l-5 11 17-11" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><text x="140" y="55" font-size="17" font-weight="800" fill="#30233A">Meow!</text></g></g><g class="scene s3"><g class="cat run"><ellipse cx="80" cy="128" rx="72" ry="7" fill="#8B789B" opacity=".65"/><path d="M33 96h15V84h24V75h39v9h14v10h-8v11h-14v8H74v-8H56v9H38v-9h-9z" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M35 91h12V81h14v-7h11v9H61v10H49v10H35z" fill="#d88a35"/><path d="M39 85Q20 75 20 62h12q4 13 21 16" fill="#d88a35" stroke="#30233A" stroke-width="3"/><path d="M102 84V62h11v10h8v15" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M105 71v-8h4v9h7v5" fill="#efa0a0"/><path d="M70 112l-12 13h-14m55-12 12 10h13" fill="none" stroke="#30233A" stroke-width="5"/><path d="M4 91h17m-13 12h18m-11 12h13" stroke="#B78BFF" stroke-width="3" stroke-linecap="round"/></g></g><g class="scene s4"><g class="cat hello"><ellipse cx="79" cy="128" rx="58" ry="7" fill="#8B789B" opacity=".65"/><path d="M49 124V91h10V80h10V71h28v9h10v12h8v32h-8v4H58z" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M51 91h11V79h11v-8h10v8H75v9H63v12H52z" fill="#d88a35"/><path d="M58 81V55h12v10h8v15M94 78V55h12v10h8v14" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M62 69V60h5v11h7v6M100 68v-9h4v9h6v5" fill="#efa0a0"/><path d="M70 96q5-5 10 0m8 0q5-5 10 0" stroke="#30233A" stroke-width="3" fill="none"/><path d="M79 107q7 7 14 0" stroke="#d98b80" stroke-width="2" fill="none"/><path d="M109 111l8-8 5 5-9 12" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M125 32h63v39h-63z" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M139 71l-4 10 17-10" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><text x="132" y="49" font-size="13" font-weight="800" fill="#30233A">Hi, I'm</text><text x="143" y="64" font-size="14" font-weight="800" fill="#30233A">Laddu!</text></g></g><g class="scene s5"><g class="cat eat"><ellipse cx="83" cy="128" rx="70" ry="7" fill="#8B789B" opacity=".65"/><path d="M36 102h12V87h18V78h48v10h11v23h-8v10H49v-8H36z" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M38 97h10V84h11v-7h13v8H59v13H48v10H38z" fill="#d88a35"/><path d="M108 99h12v-9h11v10h8v12h-8v9h-14v-9h-9z" fill="#d88a35" stroke="#30233A" stroke-width="2"/><path d="M44 81V57h12v10h8v14M92 77V55h12v10h8v13" fill="#fffaf4" stroke="#30233A" stroke-width="3"/><path d="M48 71v-9h4v9h7v5M98 69v-9h4v9h6v5" fill="#efa0a0"/><path d="M57 96q6 7 12 0m10 0q6 7 12 0" stroke="#30233A" stroke-width="3" fill="none"/><path d="M19 110h34v18H19z" fill="#ec91b0" stroke="#30233A" stroke-width="3"/><path d="M27 118h4m-2-4v8m10-4h4" stroke="#fff" stroke-width="2"/><circle cx="35" cy="117" r="2" fill="#fff"/><circle cx="31" cy="121" r="2" fill="#fff"/><circle cx="39" cy="121" r="2" fill="#fff"/></g></g></g>
 </svg>
