@@ -6,6 +6,7 @@
 <p align="center">
   <a href="https://codebyutkarsh.in"><img src="https://img.shields.io/badge/Portfolio-codebyutkarsh.in-6D28D9?style=for-the-badge" alt="Portfolio at codebyutkarsh.in"></a>
   <a href="https://www.linkedin.com/in/utkarsht2026/"><img src="https://img.shields.io/badge/LinkedIn-utkarsht2026-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:codebyutkarsh@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20touch-Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch: email codebyutkarsh@gmail.com"></a>
 </p>
 I'm Utkarsh, a B.Tech Computer Science student at Jaypee University of Information Technology (JUIT), documenting my journey through the world of technology, development, and innovation.
 
