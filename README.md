@@ -67,11 +67,11 @@ My own corner of the web, with more about me and what I’m making.
 </tr>
 </table>
 
-## Tech stack
+<h2 align="center">Tech stack</h2>
 
-**What I build with**
+<p align="center"><strong>What I build with</strong></p>
 
-<p><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,react,ts,vite,tailwind,html,firebase,git,github&perline=11" alt="Kotlin, Android Studio, Gradle, React, TypeScript, Vite, Tailwind CSS, HTML, Firebase, Git, GitHub"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,react,ts,vite,tailwind,html,firebase,git,github&perline=11" alt="Kotlin, Android Studio, Gradle, React, TypeScript, Vite, Tailwind CSS, HTML, Firebase, Git, GitHub"></p>
 
 <p>
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
@@ -79,9 +79,9 @@ My own corner of the web, with more about me and what I’m making.
   <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor">
 </p>
 
-**Languages I also work with**
+<p align="center"><strong>Languages I also work with</strong></p>
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/C-5C6BC0?style=for-the-badge&logo=c&logoColor=white" alt="C">
