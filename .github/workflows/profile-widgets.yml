@@ -30,12 +30,30 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit cards
+      - name: Refresh profile image cache keys and commit cards
         run: |
+          VERSION="${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          python - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          version = f"{os.environ['GITHUB_RUN_ID']}-{os.environ['GITHUB_RUN_ATTEMPT']}"
+          readme = Path("README.md")
+          content = readme.read_text(encoding="utf-8")
+
+          for card in ("stats", "top-langs"):
+              pattern = rf"(https://raw\\.githubusercontent\\.com/treptrition/treptrition/main/profile/{card}\\.svg\\?v=)[^\\s\\\"]+"
+              content, replacements = re.subn(pattern, rf"\\g<1>{version}", content)
+              if replacements != 1:
+                  raise SystemExit(f"Expected one {card} image URL, found {replacements}")
+
+          readme.write_text(content, encoding="utf-8")
+          PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git diff --staged --quiet || git commit -m "Update profile cards"
+          git add profile/*.svg README.md
+          git diff --staged --quiet || git commit -m "Refresh profile cards and image cache"
           git push
 
       - name: Contribution snake
