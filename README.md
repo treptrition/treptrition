@@ -13,9 +13,7 @@ My journey so far has been shaped by curiosity, experimentation, and the opportu
 
 Beyond competitions, I've explored development through projects like **FitForge**, a fitness application, along with various tools designed to make everyday student life easier. Each project has taught me something new about problem-solving, building practical solutions, and translating concepts into working products.
 
-I'm particularly fascinated by the intersection of technology, creativity, and design. Currently, I'm exploring **3D web development**, experimenting with interactive experiences, modern web technologies, and creative ways to bring websites to life.
-
-I'm still learning, building, breaking things, and improving every day. This space is where I document that process — the projects I build, the challenges I face, the things I learn, and everything in between.
+I'm still learning, building things, and improving every day. This space is where I document that process — the projects I build, the challenges I face, the things I learn, and everything in between.
 
 **Welcome to my journey.**
 
