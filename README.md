@@ -93,8 +93,8 @@ My own corner of the web, with more about me and what I’m making.
 ## GitHub activity
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="Utkarsh's GitHub stats" height="170">
-  <img src="./profile/top-langs.svg" alt="Utkarsh's top languages" height="170">
+  <img src="./profile/stats.svg?v=98125263" alt="Utkarsh's GitHub stats" height="170">
+  <img src="./profile/top-langs.svg?v=98125263" alt="Utkarsh's top languages" height="170">
 </p>
 
 <picture>
