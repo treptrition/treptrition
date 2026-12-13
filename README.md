@@ -93,8 +93,8 @@ My own corner of the web, with more about me and what I’m making.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/treptrition/treptrition/main/profile/stats.svg?v=49129027416-1" alt="Utkarsh's GitHub stats" height="170">
-  <img src="https://raw.githubusercontent.com/treptrition/treptrition/main/profile/top-langs.svg?v=49129027416-1" alt="Utkarsh's top languages" height="170">
+  <img src="https://github-readme-stats.vercel.app/api?username=treptrition&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Utkarsh's GitHub stats" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=treptrition&layout=compact&langs_count=4&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Utkarsh's most used languages" height="170">
 </p>
 
 <picture>
