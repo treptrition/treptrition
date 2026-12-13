@@ -73,7 +73,7 @@ My own corner of the web, with more about me and what I’m making.
 
 <p align="center"><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,react,ts,vite,tailwind,html,firebase,git,github&perline=11" alt="Kotlin, Android Studio, Gradle, React, TypeScript, Vite, Tailwind CSS, HTML, Firebase, Git, GitHub"></p>
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
   <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API">
   <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor">
